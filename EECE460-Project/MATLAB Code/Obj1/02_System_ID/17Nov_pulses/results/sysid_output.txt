@@ -1,0 +1,101 @@
+[Warning: run_+60_1.mat, u = 60%: pulse lasts only 4.1 tau, steady
+speed may not be reached.] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('sysid_gantry', 'C:\Users\hmk66\Downloads\sysid_runs\sysid_gantry.m', 75)" style="font-weight:bold">sysid_gantry</a> (<a href="matlab: opentoline('C:\Users\hmk66\Downloads\sysid_runs\sysid_gantry.m',75,0)">line 75</a>)] 
+[Warning: run_+70_1.mat, u = 70%: pulse lasts only 4.2 tau, steady
+speed may not be reached.] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('sysid_gantry', 'C:\Users\hmk66\Downloads\sysid_runs\sysid_gantry.m', 75)" style="font-weight:bold">sysid_gantry</a> (<a href="matlab: opentoline('C:\Users\hmk66\Downloads\sysid_runs\sysid_gantry.m',75,0)">line 75</a>)] 
+[Warning: run_+80_1.mat, u = 80%: pulse lasts only 3.6 tau, steady
+speed may not be reached.] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('sysid_gantry', 'C:\Users\hmk66\Downloads\sysid_runs\sysid_gantry.m', 75)" style="font-weight:bold">sysid_gantry</a> (<a href="matlab: opentoline('C:\Users\hmk66\Downloads\sysid_runs\sysid_gantry.m',75,0)">line 75</a>)] 
+[Warning: run_-60_1.mat, u = -60%: pulse lasts only 4.5 tau, steady
+speed may not be reached.] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('sysid_gantry', 'C:\Users\hmk66\Downloads\sysid_runs\sysid_gantry.m', 75)" style="font-weight:bold">sysid_gantry</a> (<a href="matlab: opentoline('C:\Users\hmk66\Downloads\sysid_runs\sysid_gantry.m',75,0)">line 75</a>)] 
+[Warning: run_-70_1.mat, u = -70%: pulse lasts only 4.3 tau, steady
+speed may not be reached.] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('sysid_gantry', 'C:\Users\hmk66\Downloads\sysid_runs\sysid_gantry.m', 75)" style="font-weight:bold">sysid_gantry</a> (<a href="matlab: opentoline('C:\Users\hmk66\Downloads\sysid_runs\sysid_gantry.m',75,0)">line 75</a>)] 
+[Warning: run_-80_1.mat, u = -80%: pulse lasts only 4.1 tau, steady
+speed may not be reached.] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('sysid_gantry', 'C:\Users\hmk66\Downloads\sysid_runs\sysid_gantry.m', 75)" style="font-weight:bold">sysid_gantry</a> (<a href="matlab: opentoline('C:\Users\hmk66\Downloads\sysid_runs\sysid_gantry.m',75,0)">line 75</a>)] 
+          <strong>file</strong>           <strong>u_pct</strong>    <strong>vss_m_per_s</strong>    <strong>tau_ms</strong>    <strong>fit_rms_mm</strong>    <strong>pulse_s</strong>
+    <strong>_________________</strong>    <strong>_____</strong>    <strong>___________</strong>    <strong>______</strong>    <strong>__________</strong>    <strong>_______</strong>
+
+    {'run_+40_1.mat'}      40       0.090441     29.528     0.31337       0.39  
+    {'run_+50_1.mat'}      50        0.19733     63.218     0.26411       0.39  
+    {'run_+60_1.mat'}      60        0.29186     69.945     0.21245       0.29  
+    {'run_+70_1.mat'}      70        0.37737     68.738     0.16345       0.29  
+    {'run_+80_1.mat'}      80        0.48404     81.234     0.38867       0.29  
+    {'run_-40_1.mat'}     -40      -0.095424     33.036     0.46484       0.39  
+    {'run_-50_1.mat'}     -50       -0.18494      55.28     0.40611       0.39  
+    {'run_-60_1.mat'}     -60       -0.27579     65.088      0.1665       0.29  
+    {'run_-70_1.mat'}     -70       -0.37384     68.049     0.21141       0.29  
+    {'run_-80_1.mat'}     -80       -0.46201     70.088     0.10576       0.29  
+
+
+---- Identified model ----
+Ku  = 0.009447 (m/s)/%   (both directions pooled)
+u0  = 30.01 %   (dead zone)
+tau = 68.4 ms   (median of 8 pulses with |u| >= 45 %, range 55.3 to 81.2 ms)
+  positive pulses only: Ku = 0.009672, u0 = 30.20 %, median tau = 69.3 ms
+  negative pulses only: Ku = 0.009221, u0 = 29.81 %, median tau = 66.6 ms
+
+X(s)/U(s) = 0.009447 / ( s (0.06839 s + 1) )   [u in %, x in m]
+
+---- Validation ----
+val_55.mat
+   input DZ, pooled:  position fit   95.7 %   velocity fit   86.0 %   end drift    -0.5 mm
+   input DZ, asym  :  position fit   95.5 %   velocity fit   86.5 %   end drift    -2.0 mm
+   Coulomb,  pooled:  position fit   80.3 %   velocity fit   81.3 %   end drift    11.2 mm
+   Coulomb,  asym  :  position fit   82.6 %   velocity fit   81.8 %   end drift     9.9 mm
+val_sin45_1Hz.mat
+   input DZ, pooled:  position fit   67.6 %   velocity fit   69.4 %   end drift    -2.7 mm
+   input DZ, asym  :  position fit   69.5 %   velocity fit   69.4 %   end drift    -4.6 mm
+   Coulomb,  pooled:  position fit   60.1 %   velocity fit   69.2 %   end drift    -1.7 mm
+   Coulomb,  asym  :  position fit   62.4 %   velocity fit   69.2 %   end drift    -2.8 mm
+val_sin70_0p5Hz.mat
+   input DZ, pooled:  position fit   65.2 %   velocity fit   85.2 %   end drift    30.2 mm
+   input DZ, asym  :  position fit   82.8 %   velocity fit   85.2 %   end drift     1.2 mm
+   Coulomb,  pooled:  position fit   62.5 %   velocity fit   84.0 %   end drift    31.2 mm
+   Coulomb,  asym  :  position fit   79.8 %   velocity fit   84.0 %   end drift     3.1 mm
+val_sin70_1pHz.mat
+   input DZ, pooled:  position fit   19.9 %   velocity fit   85.1 %   end drift    45.6 mm
+   input DZ, asym  :  position fit   61.7 %   velocity fit   85.2 %   end drift    16.4 mm
+   Coulomb,  pooled:  position fit   11.9 %   velocity fit   82.4 %   end drift    50.1 mm
+   Coulomb,  asym  :  position fit   49.4 %   velocity fit   82.5 %   end drift    23.8 mm
+val_sin70_2Hz.mat
+   input DZ, pooled:  position fit   72.9 %   velocity fit   73.3 %   end drift    -1.1 mm
+   input DZ, asym  :  position fit   11.5 %   velocity fit   73.3 %   end drift   -29.9 mm
+   Coulomb,  pooled:  position fit   56.6 %   velocity fit   72.8 %   end drift     6.9 mm
+   Coulomb,  asym  :  position fit   52.2 %   velocity fit   72.9 %   end drift   -15.1 mm
+val_sin70_4Hz.mat
+   input DZ, pooled:  position fit   20.5 %   velocity fit   61.2 %   end drift    -7.6 mm
+   input DZ, asym  :  position fit -204.6 %   velocity fit   61.1 %   end drift   -36.3 mm
+   Coulomb,  pooled:  position fit   61.6 %   velocity fit   61.9 %   end drift     0.4 mm
+   Coulomb,  asym  :  position fit  -45.1 %   velocity fit   61.9 %   end drift   -16.1 mm
+val_sq60_1Hz.mat
+   input DZ, pooled:  position fit    4.4 %   velocity fit   87.0 %   end drift    77.6 mm
+   input DZ, asym  :  position fit   55.2 %   velocity fit   87.5 %   end drift    38.7 mm
+   Coulomb,  pooled:  position fit   15.8 %   velocity fit   87.5 %   end drift    66.6 mm
+   Coulomb,  asym  :  position fit   61.4 %   velocity fit   87.8 %   end drift    31.6 mm
+
+---- Input delay check (input dead zone, pooled gains) ----
+  Td [ms]   Ku [(m/s)/%]   u0 [%]   tau [ms]   mean velocity fit [%]
+     0.0       0.00945     30.01       68.4          78.2
+     5.0       0.00911     29.60       57.8          78.1
+    10.0       0.00884     29.25       48.5          80.9
+    15.0       0.00862     28.96       40.2          79.0
+    20.0       0.00845     28.72       32.9          80.8
+    25.0       0.00831     28.53       25.9          77.7
+    30.0       0.00819     28.31       19.1          78.8
+    35.0       0.00805     27.99       12.7          75.7
+    40.0       0.00792     27.63        6.3          76.5
+
+  Velocity fit per validation run, Td = 0 vs Td = 10 ms:
+    val_55.mat               86.0 %  ->    88.9 %
+    val_sin45_1Hz.mat        69.4 %  ->    74.2 %
+    val_sin70_0p5Hz.mat      85.2 %  ->    82.8 %
+    val_sin70_1pHz.mat       85.1 %  ->    84.1 %
+    val_sin70_2Hz.mat        73.3 %  ->    78.0 %
+    val_sin70_4Hz.mat        61.2 %  ->    68.4 %
+    val_sq60_1Hz.mat         87.0 %  ->    90.1 %
+
+  Best: X(s)/U(s) = 0.008836 e^(-0.010 s) / ( s (0.0485 s + 1) ),  dead zone 29.2 %
